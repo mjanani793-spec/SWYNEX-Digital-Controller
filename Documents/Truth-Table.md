@@ -1,6 +1,6 @@
 # Digital Controller – Truth Table and Logic Specification
 
-## 1. Objective
+## 1. Objective 
 The objective of this document is to prepare the truth table for the SWYNEX Technologies Digital Controller as part of Task 1 – Specify Logic.
 
 ## 2. Input and Output Signals
