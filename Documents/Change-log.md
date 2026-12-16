@@ -4,7 +4,7 @@
 SWYNEX Technologies – Digital Controller
 
 ## Task
-Task 1 – Specify Logic
+Task 1 – Specify Logic 
 
 ### Version 0.1 – Repository Setup
 - Created the GitHub repository for the Digital Controller project.
