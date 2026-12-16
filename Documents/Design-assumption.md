@@ -1,5 +1,5 @@
 # Digital Controller – Design Assumptions
-
+ 
 ## 1. Project Overview
 This project is part of the SWYNEX Technologies VLSI Design Internship.
 The objective of Task 1 is to specify the logic of a Digital Controller using the provided project inputs and requirements.
