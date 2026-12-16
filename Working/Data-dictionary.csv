@@ -1,0 +1,9 @@
+field_name,data_type,allowed_values,description
+case_id,String,T01-T16,Unique validation test case identifier
+reset,Integer,0 or 1,Active-high reset input
+enable,Integer,0 or 1,Controller enable input
+input_a,Integer,0 or 1,First binary data input
+input_b,Integer,0 or 1,Second binary data input
+expected_output,Integer,0 or 1,Expected digital controller output
+observed_output,Integer,0 or 1,Output produced by the C++ validation program
+validation_status,String,PASS or FAIL,Comparison of expected and observed output
